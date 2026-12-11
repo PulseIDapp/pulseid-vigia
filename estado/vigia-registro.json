@@ -3,11 +3,11 @@
     "tlog-2026-10": "a67b4e9fe30a9c59"
   },
   "ultima": {
-    "tamano": 89,
-    "raiz": "c1f882af0c3b48ba28f9b8d58b4397ef6ca374cf62f36e171c08beff4a46184b",
-    "fecha": "2026-11-01T19:45:12.603Z",
+    "tamano": 90,
+    "raiz": "2e19ff4347406366b9313100d905530f58f32ad5d58c1e932c9d6fd20e705230",
+    "fecha": "2026-12-11T00:18:45.891Z",
     "kid": "tlog-2026-10",
-    "firma": "lWQBZn9QmaI-EFwLmlhbqYn8ObTPEIVLkagwi9Ec6cqgwBk-ncTW8OR_bJ4xg5AU0TeWzbyXes024V0b5CXlXQ"
+    "firma": "i0QpUzzcPGbeakyPg4h03ZyJmY3Ydtl6IVvpeua_ru9gxtqlIHdTI8Vhvy8fskomTPv7O8NOeICvjNEmyjbsrQ"
   },
   "historial": [
     {
@@ -1500,6 +1500,13 @@
       "fecha": "2026-11-01T19:45:12.603Z",
       "kid": "tlog-2026-10",
       "firma": "lWQBZn9QmaI-EFwLmlhbqYn8ObTPEIVLkagwi9Ec6cqgwBk-ncTW8OR_bJ4xg5AU0TeWzbyXes024V0b5CXlXQ"
+    },
+    {
+      "tamano": 90,
+      "raiz": "2e19ff4347406366b9313100d905530f58f32ad5d58c1e932c9d6fd20e705230",
+      "fecha": "2026-12-11T00:18:45.891Z",
+      "kid": "tlog-2026-10",
+      "firma": "i0QpUzzcPGbeakyPg4h03ZyJmY3Ydtl6IVvpeua_ru9gxtqlIHdTI8Vhvy8fskomTPv7O8NOeICvjNEmyjbsrQ"
     }
   ]
 }
