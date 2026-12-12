@@ -1514,6 +1514,13 @@
       "fecha": "2026-12-11T00:18:45.891Z",
       "kid": "tlog-2026-10",
       "firma": "i0QpUzzcPGbeakyPg4h03ZyJmY3Ydtl6IVvpeua_ru9gxtqlIHdTI8Vhvy8fskomTPv7O8NOeICvjNEmyjbsrQ"
+    },
+    {
+      "tamano": 90,
+      "raiz": "2e19ff4347406366b9313100d905530f58f32ad5d58c1e932c9d6fd20e705230",
+      "fecha": "2026-12-11T00:18:45.891Z",
+      "kid": "tlog-2026-10",
+      "firma": "i0QpUzzcPGbeakyPg4h03ZyJmY3Ydtl6IVvpeua_ru9gxtqlIHdTI8Vhvy8fskomTPv7O8NOeICvjNEmyjbsrQ"
     }
   ]
 }
